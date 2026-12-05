@@ -1,15 +1,12 @@
 # Running a class with coding assignments
 
 This guide is for the person who sets up DraftTrace for an instructor and looks
-after it while a class uses coding assignments. It describes the code as of
-November 22, 2026. Each statement names the file it was checked against, so it
+after it while a class uses coding assignments. Each statement names the file it was checked against, so it
 can be checked again when the code changes. Where something was not tested, it
 says so.
 
 Deployment itself (the server, the database, HTTPS, environment variables) is
-in [DEPLOY.md](../DEPLOY.md). The 2026 pilot ran on one EC2 instance, which was
-shut down on November 24, 2026; the scripts that operated it are not part of
-this repository.
+in [DEPLOY.md](../DEPLOY.md).
 
 ## What it is
 
@@ -322,7 +319,7 @@ restart.
   recent Mac, likely 3 to 5 seconds on a low-end Chromebook (estimate,
   `runner/README.md`, "Startup cost"). This costs the student's computer, not the server.
 - **No load test of coding assignments exists.** The 80 to 100 student
-  rehearsals on the 2026 pilot's AWS stack were writing quizzes. Before a
+  rehearsals were writing quizzes. Before a
   large coding class, run a rehearsal of your own, and ask students to open
   the assignment and press Run once before the class starts so the download is
   not all at once.

@@ -11,7 +11,7 @@ record the license each package declares.
 Most dependencies declare MIT, ISC, BSD or Apache-2.0. The runtime dependencies
 below declare something else. A build of DraftTrace (`npm run build`, the Docker
 image) bundles or serves them, so anyone distributing a build should read their
-terms. This list was made from the lockfiles on 2026-12-05 and is a pointer, not
+terms. This list was made from the lockfiles and is a pointer, not
 legal advice.
 
 | Package | Version | Declared license | Where it comes from |
@@ -49,7 +49,7 @@ including `ts-interface-checker` (Apache-2.0), and ships the Pyodide runtime
 and the build writes no notices file. The licenses above require their notices
 to travel with copies. Anyone who distributes a build (including serving it from
 a public site) should ship this file and the upstream license texts alongside
-it, or change that setting; this was noted on 2026-12-05 and not changed, because
+it, or change that setting. It is left as it is because
 the runner's files are pinned by hash in its manifest and tests. Whether
 `ide/dist` keeps every upstream notice was not audited.
 
