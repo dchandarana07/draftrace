@@ -88,7 +88,7 @@ CI runs the full set, the build and the production Docker image on every pull re
 
 ## Deploying
 
-DraftTrace ships as a single container. [DEPLOY.md](DEPLOY.md) covers environment variables and health checks, [LTI13_RUNBOOK.md](LTI13_RUNBOOK.md) covers LTI 1.3, and [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md) is the review to read before putting student data in a deployment. For classes with coding assignments, see [docs/CODING_CLASS_GUIDE.md](docs/CODING_CLASS_GUIDE.md).
+DraftTrace ships as a single container. [DEPLOY.md](DEPLOY.md) covers environment variables and health checks, and [LTI13_RUNBOOK.md](LTI13_RUNBOOK.md) covers LTI 1.3. For classes with coding assignments, see [docs/CODING_CLASS_GUIDE.md](docs/CODING_CLASS_GUIDE.md).
 
 ## Citation
 
