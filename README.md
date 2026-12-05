@@ -23,20 +23,6 @@ This repository accompanies the paper:
 
 The code has continued to change since the paper was submitted in September 2026; coding assignments, for example, were added in November 2026.
 
-## Status and limitations
-
-This is research software from a project at Arizona State University. It was used in a classroom pilot in 2026; it is not a hardened product.
-
-- [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md) is the readiness review: what was and was not checked, and the known limitations. Read it before putting student data in a deployment.
-- [docs/PROJECT_STATE.md](docs/PROJECT_STATE.md) lists what exists and the open items, as of November 2026.
-- The attribution describes the recording, not the writer. Text typed from another screen is recorded as typed. Client timestamps and source labels are untrusted observations.
-- The typing-rhythm indicators are experimental, were calibrated on limited data, abstain often and can be wrong in both directions. They are not evidence of misconduct.
-- The benchmark results are on synthetic sessions and are consistency checks, not accuracy estimates. The agreement study in `benchmark/kappa/` used LLM agents as adjudicators, not people, and they were given the generator's own list of pasted and inserted texts (see [Benchmark](#benchmark)).
-- The instructor report shows a review band (`src/lib/verdict.ts`; the internal names run from `fully_human` to `copied`). It is a triage label computed from the share of uncited pasted text against thresholds that are heuristic and uncalibrated. It is advisory and not a finding about a student.
-- No student writing and no row-level classroom records are in this repository. Counts from the 2026 classroom pilot (81 recordings) do appear, in `benchmark/detector-eval.md` and in a few code comments. Most are totals over the cohort, but some cells count a single recording (for example 1 of 73), so "aggregate" does not mean every figure covers many students. Those recordings were also used while the typing indicators were being developed; they are not a held-out test set.
-- Nothing in this repository detects AI-written text. The database and some report code still carry fields for an AI-detector score from an early design; nothing fills them (see "The unused AI-detector fields" in [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md)).
-- Known security limitations are listed in [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md#known-security-limitations).
-
 ## Repository layout
 
 | Path | What |
@@ -158,7 +144,7 @@ CI (`.github/workflows/ci.yml`) runs all of the above on every pull request and 
 
 ## Benchmark
 
-`benchmark/` holds the inputs and outputs of the evaluations. There is no student writing in it. The essays are synthetic, and the only classroom figures are counts (see the note on those under [Status and limitations](#status-and-limitations)).
+`benchmark/` holds the inputs and outputs of the evaluations. There is no student writing in it. The essays are synthetic, and the only classroom figures are counts.
 
 - **Reconstruction benchmark.** `npx tsx scripts/stress/run.ts` builds 242 synthetic sessions (200 procedural, 12 adversarial and edge cases, and the 30 LLM-authored recipes in `benchmark/recipes/`), runs each through the provenance engine and compares the result with the composition the generator put in. It needs no database and rewrites `benchmark/metrics.md`, `benchmark/labels.jsonl` and `benchmark/results.jsonl`. The generator and the engine consume the same ProseMirror step log, so agreement here shows that the engine reconstructs what was recorded. The expected review band is derived from the generator's composition with the same thresholds the engine uses, so the review-band row in `benchmark/metrics.md` is a consistency check too. None of this is an accuracy estimate on real writing.
 - **End to end.** With the development server running (`npm run dev`), `npx tsx scripts/stress/e2e-live.ts 25` replays the same recipes through the HTTP API and the database and checks that nothing is lost on the way; see `benchmark/e2e/README.md`.
