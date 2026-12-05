@@ -49,7 +49,7 @@ The app is at `http://localhost:5173` and the API on port 3001. `npm run build:c
 
 To sign in locally, open `http://localhost:5173/api/auth/dev-login?handle=NAME&role=instructor&redirect=/instructor` (or `role=student&redirect=/` for a student). The name chip in the header switches that account between the two roles. Dev sign-in exists only outside production.
 
-[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) has the rest: launching a writing assignment without an LMS, sign-in details, and the full test matrix.
+[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) has the rest: how to open a writing assignment locally without Canvas, sign-in details, and the full test matrix.
 
 ## Where things are in the app
 
@@ -68,8 +68,7 @@ To sign in locally, open `http://localhost:5173/api/auth/dev-login?handle=NAME&r
 | `drizzle/` | SQL migrations |
 | `ide/`, `runner/` | The coding workspace and the sandboxed in-browser code runner |
 | `test/` | Unit, PostgreSQL and real-browser test suites |
-| `scripts/` | Build helpers, the benchmark and load harnesses, and typing simulators |
-| `benchmark/` | Benchmark recipes, results and reports |
+| `scripts/` | Build helpers, load harnesses and typing simulators |
 | `docs/` | Developer guide, project state and a guide to running a class with coding assignments |
 
 ## Tests
@@ -86,17 +85,6 @@ TEST_PG_URL=postgres://USER:PASSWORD@127.0.0.1:PORT npm run test:all
 ```
 
 CI runs the full set, the build and the production Docker image on every pull request. The test suites reset the databases they are given, so point them only at a local test database. Details are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#tests).
-
-## Benchmark
-
-`benchmark/` holds the evaluation inputs and outputs. All essays in it are synthetic; it contains no student writing.
-
-- **Reconstruction.** `npx tsx scripts/stress/run.ts` builds 242 synthetic writing sessions with a known composition, runs each through the attribution engine and checks that the engine recovers what was recorded. It needs no database.
-- **End to end.** `npx tsx scripts/stress/e2e-live.ts 25` replays the same sessions through the running API and database and checks that nothing is lost on the way.
-- **Label agreement.** `benchmark/kappa/` checks that the engine's per-character labels land on the right characters, using LLM adjudicators.
-- **Typing indicators.** `benchmark/detector-eval.md` reports how the experimental typing-rhythm indicators behave on recorded and synthetic sessions.
-
-What each of these does and does not show is written up in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#benchmark-notes) and in the README files inside `benchmark/`.
 
 ## Deploying
 
