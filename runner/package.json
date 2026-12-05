@@ -1,0 +1,24 @@
+{
+  "name": "@drafttrace/code-runner",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Sandboxed in-browser runner for student Python and JavaScript/TypeScript programs (opaque-origin iframe + workers).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:browser": "node build.mjs && node test/browser.test.mjs"
+  },
+  "dependencies": {
+    "pyodide": "314.0.8",
+    "sucrase": "3.35.1"
+  },
+  "devDependencies": {
+    "@types/node": "25.6.0",
+    "esbuild": "0.25.12",
+    "helmet": "8.2.0",
+    "playwright-core": "1.61.1",
+    "typescript": "5.9.3"
+  }
+}

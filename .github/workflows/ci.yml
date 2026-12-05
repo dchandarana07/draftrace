@@ -1,0 +1,223 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# A newer push to the same PR cancels the run it replaces; every pushed commit keeps its run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# Three jobs run side by side so wall time is the longest one, not the sum:
+#   verify       typecheck, unit + PostgreSQL + real-Chrome regressions, the app half
+#                of `npm run build`, and the coding record pages on a Vite dev server
+#   code-bundles the whole `npm run build` (app + ide/ + runner/ + brotli), the runner
+#                typecheck, the ide/ and runner/ real-Chrome suites and the student
+#                workspace end to end
+#   image        the production Docker image from a clean context, booted and
+#                checked for the workspace and runner bundles
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: drafttrace_test
+          POSTGRES_PASSWORD: local-ci-only
+          POSTGRES_DB: drafttrace_access_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U drafttrace_test -d drafttrace_access_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DRAFTTRACE_ACCESS_TEST_URL: postgres://drafttrace_test:local-ci-only@127.0.0.1:5432/drafttrace_access_test
+      DRAFTTRACE_INTEGRITY_TEST_URL: postgres://drafttrace_test:local-ci-only@127.0.0.1:5432/drafttrace_integrity_test
+      DRAFTTRACE_CODE_TEST_URL: postgres://drafttrace_test:local-ci-only@127.0.0.1:5432/drafttrace_code_test
+      DRAFTTRACE_B5B1_TEST_URL: postgres://drafttrace_test:local-ci-only@127.0.0.1:5432/drafttrace_b5b1_test
+      DRAFTTRACE_BROWSER_TESTS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Prepare disposable integration databases
+        run: >-
+          node --input-type=module -e 'import pg from "pg";
+          const pool = new pg.Pool({connectionString: process.env.DRAFTTRACE_ACCESS_TEST_URL});
+          await pool.query("CREATE DATABASE drafttrace_integrity_test");
+          await pool.query("CREATE DATABASE drafttrace_code_test");
+          await pool.query("CREATE DATABASE drafttrace_b5b1_test");
+          await pool.end();'
+      # Google Chrome stable at the time of the run: the version is not pinned
+      # (the vitest browser suites launch the installed `chrome` channel), so
+      # print it to compare runs when a browser test changes behaviour.
+      - name: Install Chrome for real editor regressions
+        run: |
+          npx playwright-core install --with-deps chrome
+          google-chrome --version || true
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Unit, PostgreSQL and real Chrome regressions
+        run: npm run test -- --maxWorkers=2
+      # The app half of `npm run build`; the code-bundles job runs the whole build.
+      - name: Production build (app)
+        run: npm run build:app
+      # Self-contained: its own Vite dev server on its own port. A cold Vite
+      # start can take longer than the test's 15 s per navigation, so the page
+      # is opened once (scripts/warm-page.mjs) before the test runs.
+      - name: Coding record pages (real Chrome, Vite dev server)
+        run: |
+          BROWSER=none npx vite --host 127.0.0.1 --port 5199 --strictPort > /tmp/drafttrace-code-record-vite.log 2>&1 &
+          vite_pid=$!
+          trap 'kill "$vite_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..60}; do
+            if curl --fail --silent http://127.0.0.1:5199/code-preview.html > /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/warm-page.mjs 'http://127.0.0.1:5199/code-preview.html?v=pastes'
+          CODE_RECORD_BASE=http://127.0.0.1:5199 node test/code-record-browser.mjs
+      - name: Vite log (code record pages)
+        if: failure()
+        run: tail -n 200 /tmp/drafttrace-code-record-vite.log || true
+
+  code-bundles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: drafttrace_ci
+          POSTGRES_PASSWORD: local-ci-only
+          POSTGRES_DB: drafttrace_code_e2e
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U drafttrace_ci -d drafttrace_code_e2e"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://drafttrace_ci:local-ci-only@127.0.0.1:5432/drafttrace_code_e2e
+      COOKIE_SECRET: local-ci-only-cookie-secret-not-for-production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            ide/package-lock.json
+            runner/package-lock.json
+      - name: Cache Pyodide package wheels
+        uses: actions/cache@v4
+        with:
+          path: runner/.cache/pyodide-packages
+          key: pyodide-wheels-${{ hashFiles('runner/package-lock.json', 'runner/runner.config.json') }}
+      # Root install first: ide/ imports the app's src/lib/code and its typecheck
+      # resolves esbuild's types from the root node_modules (see the Dockerfile).
+      - run: npm ci
+      # The literal root build (its app half also runs in verify; ~30 s here).
+      - name: Production build (app, ide, runner, brotli)
+        run: npm run build
+      - name: Bundle sizes
+        run: |
+          for d in ide/dist runner/dist; do
+            raw=$(find "$d" -type f ! -name '*.br' -printf '%s\n' | awk '{s+=$1} END {print s+0}')
+            br=$(find "$d" -type f -name '*.br' -printf '%s\n' | awk '{s+=$1} END {print s+0}')
+            echo "$d: $((raw / 1024)) KiB raw, $((br / 1024)) KiB in .br copies"
+          done
+      - name: Runner typecheck
+        run: npm --prefix runner run typecheck
+      - name: Install Chrome
+        run: |
+          npx playwright-core install --with-deps chrome
+          google-chrome --version || true
+      # `npm test` in ide/ would rebuild dist/; reuse the one just built.
+      - name: Workspace (ide) real-Chrome suite
+        working-directory: ide
+        run: |
+          npm run build:test
+          npm run test:only
+      # `npm run test:browser` in runner/ would rebuild dist/; reuse it.
+      - name: Runner real-Chrome suite
+        working-directory: runner
+        run: node test/browser.test.mjs
+      # The whole student path against the real server: instructor publishes, a
+      # student works, runs, pastes, reloads, goes offline, submits; then the record.
+      - name: Student workspace end to end (real server, PostgreSQL, real Chrome)
+        run: |
+          npx drizzle-kit migrate
+          node test/code-workspace-browser.mjs
+      - name: Keep browser test output
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: code-bundles-test-output
+          path: |
+            ide/test/output/
+            runner/test/.build/results.json
+          retention-days: 7
+          if-no-files-found: ignore
+
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: drafttrace_ci
+          POSTGRES_PASSWORD: local-ci-only
+          POSTGRES_DB: drafttrace_image
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U drafttrace_ci -d drafttrace_image"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the production image
+        run: docker build --progress=plain -t drafttrace:ci .
+      - name: Image size
+        run: docker image inspect drafttrace:ci --format '{{.Size}}' | awk '{printf "drafttrace:ci %.0f MB\n", $1 / 1048576}'
+      - name: Boot the image (migrations, then serve)
+        run: |
+          docker run -d --name drafttrace-ci --network host \
+            -e DATABASE_URL=postgres://drafttrace_ci:local-ci-only@127.0.0.1:5432/drafttrace_image \
+            -e COOKIE_SECRET=local-ci-only-cookie-secret-not-for-production \
+            -e PORT=8080 \
+            drafttrace:ci
+          # Readiness also waits for the heavy-processing worker thread to report in.
+          for attempt in {1..120}; do
+            if curl --fail --silent http://127.0.0.1:8080/api/readiness > /dev/null; then break; fi
+            if [ "$(docker inspect -f '{{.State.Running}}' drafttrace-ci)" != "true" ]; then echo "container exited"; exit 1; fi
+            sleep 1
+          done
+          curl --fail --silent --show-error http://127.0.0.1:8080/api/readiness > /dev/null
+      - name: Runs as a non-root user
+        run: |
+          uid=$(docker exec drafttrace-ci id -u)
+          echo "uid $uid"
+          [ -n "$uid" ] && [ "$uid" != "0" ]
+      - name: Workspace and runner bundles are served with the right headers
+        run: node scripts/check-code-static.mjs http://127.0.0.1:8080
+      - name: Container log
+        if: always()
+        run: docker logs drafttrace-ci 2>&1 | tail -n 200 || true

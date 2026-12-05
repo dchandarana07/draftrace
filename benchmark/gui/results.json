@@ -1,0 +1,125 @@
+{
+  "base": "http://localhost:5173",
+  "rows": [
+    {
+      "id": "all-typed",
+      "sessionId": "18de9658-9bb0-4293-a596-60e6cb24795c",
+      "events": 319,
+      "sources": 0,
+      "perOrigin": {
+        "typed": {
+          "truth": 1,
+          "engine": 1
+        },
+        "ai": {
+          "truth": 0,
+          "engine": 0
+        },
+        "cited": {
+          "truth": 0,
+          "engine": 0
+        },
+        "uncited": {
+          "truth": 0,
+          "engine": 0
+        }
+      },
+      "tv": 0,
+      "maxErr": 0,
+      "verdict": "fully_human",
+      "verdictOK": true,
+      "compositionOK": true,
+      "pass": true
+    },
+    {
+      "id": "typed-plus-uncited-paste",
+      "sessionId": "570cc646-3473-4c50-a13c-51613011e064",
+      "events": 192,
+      "sources": 0,
+      "perOrigin": {
+        "typed": {
+          "truth": 0.531,
+          "engine": 0.531
+        },
+        "ai": {
+          "truth": 0,
+          "engine": 0
+        },
+        "cited": {
+          "truth": 0,
+          "engine": 0
+        },
+        "uncited": {
+          "truth": 0.469,
+          "engine": 0.469
+        }
+      },
+      "tv": 0,
+      "maxErr": 0,
+      "verdict": "likely_copied",
+      "verdictOK": true,
+      "compositionOK": true,
+      "pass": true
+    },
+    {
+      "id": "typed-plus-cited-paste",
+      "sessionId": "5ccb7093-009e-4875-8cb6-c6bc3f7ccb74",
+      "events": 192,
+      "sources": 1,
+      "perOrigin": {
+        "typed": {
+          "truth": 0.531,
+          "engine": 0.531
+        },
+        "ai": {
+          "truth": 0,
+          "engine": 0
+        },
+        "cited": {
+          "truth": 0.469,
+          "engine": 0.469
+        },
+        "uncited": {
+          "truth": 0,
+          "engine": 0
+        }
+      },
+      "tv": 0,
+      "maxErr": 0,
+      "verdict": "fully_human",
+      "verdictOK": true,
+      "compositionOK": true,
+      "pass": true
+    },
+    {
+      "id": "mixed-cited-and-uncited",
+      "sessionId": "8b2321e4-e88d-4e60-99f0-eeebbb3d5068",
+      "events": 321,
+      "sources": 1,
+      "perOrigin": {
+        "typed": {
+          "truth": 0.483,
+          "engine": 0.483
+        },
+        "ai": {
+          "truth": 0,
+          "engine": 0
+        },
+        "cited": {
+          "truth": 0.256,
+          "engine": 0.256
+        },
+        "uncited": {
+          "truth": 0.261,
+          "engine": 0.261
+        }
+      },
+      "tv": 0,
+      "maxErr": 0,
+      "verdict": "likely_copied",
+      "verdictOK": true,
+      "compositionOK": true,
+      "pass": true
+    }
+  ]
+}

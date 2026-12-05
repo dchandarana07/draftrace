@@ -1,0 +1,48 @@
+{
+  "name": "drafttrace-ide",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Embedded code workspace for DraftTrace coding assignments (built on @codingame/monaco-vscode-api).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:test": "vite build --mode test --outDir dist-test",
+    "typecheck": "tsc --noEmit",
+    "serve": "node scripts/serve.mjs",
+    "test": "npm run build && npm run build:test && node test/ide.browser.mjs",
+    "test:only": "node test/ide.browser.mjs"
+  },
+  "dependencies": {
+    "@codingame/monaco-vscode-api": "39.0.4",
+    "@codingame/monaco-vscode-configuration-service-override": "39.0.4",
+    "@codingame/monaco-vscode-dialogs-service-override": "39.0.4",
+    "@codingame/monaco-vscode-explorer-service-override": "39.0.4",
+    "@codingame/monaco-vscode-extensions-service-override": "39.0.4",
+    "@codingame/monaco-vscode-files-service-override": "39.0.4",
+    "@codingame/monaco-vscode-javascript-default-extension": "39.0.4",
+    "@codingame/monaco-vscode-keybindings-service-override": "39.0.4",
+    "@codingame/monaco-vscode-languages-service-override": "39.0.4",
+    "@codingame/monaco-vscode-model-service-override": "39.0.4",
+    "@codingame/monaco-vscode-output-service-override": "39.0.4",
+    "@codingame/monaco-vscode-python-default-extension": "39.0.4",
+    "@codingame/monaco-vscode-quickaccess-service-override": "39.0.4",
+    "@codingame/monaco-vscode-search-service-override": "39.0.4",
+    "@codingame/monaco-vscode-snippets-service-override": "39.0.4",
+    "@codingame/monaco-vscode-terminal-service-override": "39.0.4",
+    "@codingame/monaco-vscode-textmate-service-override": "39.0.4",
+    "@codingame/monaco-vscode-theme-service-override": "39.0.4",
+    "@codingame/monaco-vscode-theme-seti-default-extension": "39.0.4",
+    "@codingame/monaco-vscode-typescript-basics-default-extension": "39.0.4",
+    "@codingame/monaco-vscode-workbench-service-override": "39.0.4",
+    "monaco-editor": "npm:@codingame/monaco-vscode-editor-api@39.0.4",
+    "vscode": "npm:@codingame/monaco-vscode-extension-api@39.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "playwright-core": "1.61.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.5"
+  }
+}

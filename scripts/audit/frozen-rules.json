@@ -1,0 +1,27 @@
+{
+  "frozenBeforeHumanEvaluation": false,
+  "frozenAt": "2026-09-22T18:40:57.065693+00:00",
+  "featureAndRuleSourceSha256": "62b695068b987971c5bcd9883e0471a00550d220875bca5235c69454ff8c881d",
+  "freezeStatus": {
+    "checkedOn": "2026-12-05",
+    "currentRuleSourceMatchesFreeze": false,
+    "currentRuleSourceSha256": "ef7bbd8f79983ea0ab9ff2f9040b9f99a5fb8b471ee4fc63d06bf8fc8775ecf6",
+    "note": "The hash above is of src/lib/automationPatterns.ts as it was from the 2026-09-22 freeze until 2026-10-17 (rule version timing-patterns-v1). That version is not in this repository. The file was changed in behaviour after the freeze: on 2026-10-17 (timing-patterns-v2), on 2026-11-18 (timing-patterns-v3, in which the word-rhythm rule decides only at keyboard speed) and again on 2026-11-24. The threshold values under \"limits\" are unchanged in the current file. scripts/audit/evaluate-automation.ts therefore refuses to run against this tree, as intended: the frozen experiment cannot be reproduced from here, and results produced with the current rules are not results of the frozen experiment. frozenBeforeHumanEvaluation was true for the 2026-09-22 rules and was set to false here on 2026-12-05 because it does not hold for the rules in this tree."
+  },
+  "developmentEvidence": "Existing class and bots, prior 151 KUPA essay traces, plus KUPA development partition only. Known bot families are development data.",
+  "evaluationPartition": "KUPA participant SHA256 prefix modulo 3 == 0, excluding the 151 previously seen IDs, shared across both tasks. 274 participants.",
+  "limits": {
+    "minIntervals": 300,
+    "minWords": 60,
+    "windowWords": 20,
+    "minWindows": 3,
+    "minWindowShare": 0.75,
+    "withinWordCV": 0.19,
+    "motorCV": 0.42,
+    "wordPaceCV": 0.25,
+    "wordWindowCV": 0.2,
+    "spaceRatio": 2.2,
+    "spaceCV": 0.3,
+    "spaceWindowRatio": 2.0
+  }
+}

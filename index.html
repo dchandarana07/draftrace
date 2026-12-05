@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>DraftTrace</title>
+    <!-- Apply the stored theme before the first paint, so the landing and quiz
+         pages do not flash light for a student who chose dark mode (the app
+         used to apply it only after sign-in and document setup). Same key and
+         rule as src/store/doc.ts: dark only when explicitly chosen. The coding
+         workspace (/code) has no dark styles, so it stays light. -->
+    <script>
+      try {
+        if (localStorage.getItem('asu-writer:dark') === '1' && !/^\/code(\/|$)/.test(location.pathname))
+          document.documentElement.classList.add('dark')
+      } catch (e) { /* storage blocked (e.g. a third-party iframe): stay light */ }
+    </script>
+    <style>html.dark { background-color: #020617; color-scheme: dark; }</style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

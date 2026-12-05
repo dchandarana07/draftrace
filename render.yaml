@@ -1,0 +1,56 @@
+# A STARTING POINT ONLY. This file dates from an early Render blueprint and is
+# not exercised by CI or any current deployment (see DEPLOY.md).
+#
+# Render Blueprint for DraftTrace — one web service (Docker) + one Postgres.
+# Deploy: Render Dashboard → New → Blueprint → connect this repo. Render reads
+# this file, provisions both, and wires DATABASE_URL automatically. Then set the
+# `sync:false` secrets in the dashboard (see RENDER_DEPLOY.md).
+# Keep it at ONE instance: replay protection and rate limits are in-process.
+services:
+  - type: web
+    name: drafttrace
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter                 # placeholder; choose a plan before real use
+    numInstances: 1               # in-process nonce store and rate limits: never scale out
+    region: oregon
+    healthCheckPath: /api/readiness   # checks the database too; /api/health is liveness only
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # no public demo (guest accounts at /) on a school's own install; see DEPLOY.md
+      - key: DEMO_ENABLED
+        value: "0"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: drafttrace-db
+          property: connectionString
+      # generated once, kept by Render — signs session cookies
+      - key: COOKIE_SECRET
+        generateValue: true
+      # --- secrets you set in the dashboard (never in git) ---
+      - key: LTI_CONSUMER_KEY        # unique, NOT the dev default (the guard refuses defaults in prod)
+        sync: false
+      - key: LTI_SHARED_SECRET       # unique strong random
+        sync: false
+      - key: CANVAS_BASE_URL         # e.g. https://<school>.instructure.com
+        sync: false
+      - key: CANVAS_API_TOKEN        # your Canvas token
+        sync: false
+      - key: CANVAS_COURSE_ID        # numeric Canvas course id
+        sync: false
+      - key: ASKAI_API_KEY           # OpenRouter key for the in-app Ask AI coach (optional)
+        sync: false
+      - key: ADMIN_LOGIN_TOKEN       # 24+ random chars: instructor sign-in without Canvas (optional)
+        sync: false
+      # set these two AFTER the first deploy, once you know the Render URL:
+      - key: LTI_LAUNCH_URL          # https://<render-url>/api/lti/launch
+        sync: false
+      - key: LTI_APP_BASE            # https://<render-url>
+        sync: false
+databases:
+  - name: drafttrace-db
+    plan: free                    # placeholder: free Postgres expires; not for student data
+    databaseName: drafttrace
+    user: drafttrace

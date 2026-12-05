@@ -1,0 +1,95 @@
+import { EventEmitter } from 'node:events'
+import { beforeEach, expect, it, vi } from 'vitest'
+const mocks = vi.hoisted(() => ({ replay: vi.fn(), aggregate: vi.fn(), categories: vi.fn(), select: vi.fn() }))
+const port = new EventEmitter() as EventEmitter & { postMessage: ReturnType<typeof vi.fn> }
+port.postMessage = vi.fn()
+vi.mock('dotenv/config', () => ({}))
+vi.mock('node:worker_threads', () => ({ get parentPort() { return port } }))
+vi.mock('../server/lib/exportDoc', () => ({ buildSessionDoc: mocks.replay }))
+vi.mock('../server/lib/cohort', () => ({ upsertSessionMetrics: mocks.aggregate }))
+vi.mock('../server/lib/categoryMetrics', () => ({ upsertCategoryMetrics: mocks.categories }))
+vi.mock('../server/db/client', async () => ({ db: { select: mocks.select }, schema: await import('../server/db/schema') }))
+const complete = { stepsSkipped: 0, plainText: '', content: { type: 'doc' }, eventCount: 0, maxEventId: 0, prov: {} }
+beforeEach(() => {
+  vi.resetModules()
+  port.removeAllListeners()
+  vi.clearAllMocks()
+  mocks.aggregate.mockResolvedValue(undefined)
+  mocks.categories.mockResolvedValue(undefined)
+  mocks.replay.mockReset().mockResolvedValue(complete)
+  mocks.select.mockReturnValue({ from: () => ({ where: () => ({ limit: async () => [] }) }) })
+})
+const finished = (id: number) => vi.waitFor(() => expect(port.postMessage).toHaveBeenCalledWith(expect.objectContaining({ id, ok: true })))
+function deferred() {
+  let resolve!: (value: typeof complete) => void
+  const promise = new Promise<typeof complete>(r => { resolve = r })
+  return { promise, resolve }
+}
+
+it('does not publish provenance or a matching verdict from an incomplete replay', async () => {
+  mocks.aggregate.mockResolvedValue(undefined)
+  mocks.replay.mockResolvedValue({ stepsSkipped: 1, plainText: 'partial', prov: {} })
+  await import('../server/lib/heavyWorker')
+  port.emit('message', { id: 1, kind: 'metrics', payload: { sessionId: 'synthetic' } })
+  await vi.waitFor(() => expect(port.postMessage).toHaveBeenCalledWith(expect.objectContaining({ id: 1, ok: true })))
+  const result = port.postMessage.mock.calls.find(([m]) => m.id === 1 && m.ok)?.[0].result
+  expect(result).toMatchObject({ mismatch: null, stepsSkipped: 1 })
+  expect(result.errors).toContain('replay: incomplete reconstruction')
+  expect(mocks.categories).not.toHaveBeenCalled()
+  expect(mocks.select).not.toHaveBeenCalled()
+})
+
+it('rejects failed replay without publishing categories or comparison', async () => {
+  mocks.replay.mockRejectedValue(new Error('broken replay'))
+  await import('../server/lib/heavyWorker')
+  port.emit('message', { id: 1, kind: 'metrics', payload: { sessionId: 'synthetic' } })
+  await finished(1)
+  expect(mocks.categories).not.toHaveBeenCalled()
+  expect(mocks.select).not.toHaveBeenCalled()
+})
+it('preserves the unsubmitted status while publishing complete live metrics', async () => {
+  await import('../server/lib/heavyWorker')
+  port.emit('message', { id: 1, kind: 'metrics', payload: { sessionId: 'synthetic', submitted: null } })
+  await finished(1)
+  expect(mocks.aggregate).toHaveBeenCalledWith(expect.objectContaining({ submitted: null }))
+  expect(mocks.categories).toHaveBeenCalledOnce()
+  expect(port.postMessage).toHaveBeenCalledWith({ id: 1, ok: true, result: { errors: [], mismatch: null, stepsSkipped: 0 } })
+})
+it('acknowledges queued cancellation and never executes the cancelled job', async () => {
+  const gate = deferred()
+  mocks.replay.mockReturnValueOnce(gate.promise)
+  await import('../server/lib/heavyWorker')
+  port.emit('message', { id: 1, kind: 'buildDoc', payload: { sessionId: 'first' } })
+  port.emit('message', { id: 2, kind: 'buildDoc', payload: { sessionId: 'cancelled' } })
+  port.emit('message', { cancel: 2 })
+  expect(port.postMessage).toHaveBeenCalledWith({ id: 2, cancelled: true })
+  gate.resolve(complete)
+  await finished(1)
+  expect(mocks.replay.mock.calls).toEqual([['first']])
+  expect(port.postMessage.mock.calls.filter(([m]) => m.id === 2)).toEqual([[{ id: 2, cancelled: true }]])
+})
+it('does not acknowledge running cancellation until normal completion releases work', async () => {
+  const gate = deferred()
+  mocks.replay.mockReturnValueOnce(gate.promise)
+  await import('../server/lib/heavyWorker')
+  port.emit('message', { id: 1, kind: 'buildDoc', payload: { sessionId: 'running' } })
+  port.emit('message', { cancel: 1 })
+  expect(port.postMessage).not.toHaveBeenCalledWith({ id: 1, cancelled: true })
+  expect(port.postMessage).not.toHaveBeenCalledWith(expect.objectContaining({ id: 1, ok: true }))
+  gate.resolve(complete)
+  await finished(1)
+  expect(port.postMessage.mock.calls.filter(([m]) => m.id === 1)).toHaveLength(2)
+})
+it('executes mixed document and metrics jobs FIFO without document priority starvation', async () => {
+  const gate = deferred()
+  mocks.replay.mockReturnValueOnce(gate.promise)
+  await import('../server/lib/heavyWorker')
+  port.emit('message', { id: 1, kind: 'buildDoc', payload: { sessionId: 'first' } })
+  port.emit('message', { id: 2, kind: 'metrics', payload: { sessionId: 'second' } })
+  port.emit('message', { id: 3, kind: 'buildDoc', payload: { sessionId: 'third' } })
+  expect(mocks.replay).toHaveBeenCalledTimes(1)
+  gate.resolve(complete)
+  await finished(3)
+  expect(port.postMessage.mock.calls.filter(([m]) => m.started).map(([m]) => m.id)).toEqual([1, 2, 3])
+  expect(mocks.replay.mock.calls).toEqual([['first'], ['second'], ['third']])
+})

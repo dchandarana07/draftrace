@@ -1,0 +1,1 @@
+ALTER TABLE "sources" ADD COLUMN "usage_kind" text;

@@ -1,0 +1,6751 @@
+{
+ "seed": {
+  "main.py": "# Assignment 1: averages\n\n\ndef average(values):\n    pass\n\n\nif __name__ == \"__main__\":\n    print(average([1, 2, 3]))\n",
+  "README.txt": "Write average(values) so that it returns the mean of a list of numbers.\n"
+ },
+ "events": [
+  {
+   "type": "session.start",
+   "root": "/workspace",
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+   "library": "@codingame/monaco-vscode-api@39.0.4",
+   "seq": 1,
+   "t": 1794979075694
+  },
+  {
+   "type": "doc.open",
+   "path": "main.py",
+   "text": "# Assignment 1: averages\n\n\ndef average(values):\n    pass\n\n\nif __name__ == \"__main__\":\n    print(average([1, 2, 3]))\n",
+   "eol": "\n",
+   "versionId": 1,
+   "seq": 2,
+   "t": 1794979075784
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 3,
+   "t": 1794979077383
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 2,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 52,
+     "length": 4,
+     "range": [
+      5,
+      5,
+      5,
+      9
+     ],
+     "text": "t",
+     "removed": "pass"
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 13,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 12
+   },
+   "seq": 4,
+   "t": 1794979077398
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 5,
+   "t": 1794979077448
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 3,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 53,
+     "length": 0,
+     "range": [
+      5,
+      6,
+      5,
+      6
+     ],
+     "text": "o",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "o",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 6,
+   "t": 1794979077450
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 7,
+   "t": 1794979077540
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 4,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 54,
+     "length": 0,
+     "range": [
+      5,
+      7,
+      5,
+      7
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 8,
+   "t": 1794979077542
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 9,
+   "t": 1794979077615
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 5,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 55,
+     "length": 0,
+     "range": [
+      5,
+      8,
+      5,
+      8
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 10,
+   "t": 1794979077615
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 11,
+   "t": 1794979077642
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 6,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 56,
+     "length": 0,
+     "range": [
+      5,
+      9,
+      5,
+      9
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 12,
+   "t": 1794979077643
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 13,
+   "t": 1794979077713
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 7,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 57,
+     "length": 0,
+     "range": [
+      5,
+      10,
+      5,
+      10
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 14,
+   "t": 1794979077715
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 15,
+   "t": 1794979077756
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 8,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 58,
+     "length": 0,
+     "range": [
+      5,
+      11,
+      5,
+      11
+     ],
+     "text": "=",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "=",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 16,
+   "t": 1794979077757
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 17,
+   "t": 1794979077808
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 9,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 59,
+     "length": 0,
+     "range": [
+      5,
+      12,
+      5,
+      12
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 18,
+   "t": 1794979077809
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 19,
+   "t": 1794979077840
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 10,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 60,
+     "length": 0,
+     "range": [
+      5,
+      13,
+      5,
+      13
+     ],
+     "text": "0",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "0",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 20,
+   "t": 1794979077841
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 21,
+   "t": 1794979077885
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 11,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 61,
+     "length": 0,
+     "range": [
+      5,
+      14,
+      5,
+      14
+     ],
+     "text": "\n    ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "beforeinput",
+    "detail": "insertParagraph",
+    "ageMs": 5,
+    "sameTask": true
+   },
+   "typed": "indent",
+   "command": {
+    "id": "type",
+    "ageMs": 5
+   },
+   "seq": 22,
+   "t": 1794979077890
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 23,
+   "t": 1794979077919
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 12,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 66,
+     "length": 0,
+     "range": [
+      6,
+      5,
+      6,
+      5
+     ],
+     "text": "f",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "f",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 24,
+   "t": 1794979077920
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 25,
+   "t": 1794979077983
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 13,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 67,
+     "length": 0,
+     "range": [
+      6,
+      6,
+      6,
+      6
+     ],
+     "text": "o",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "o",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 26,
+   "t": 1794979077983
+  },
+  {
+   "type": "config.change",
+   "keys": [
+    "window.newWindowProfile"
+   ],
+   "values": {
+    "window.newWindowProfile": null
+   },
+   "seq": 27,
+   "t": 1794979078073
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 28,
+   "t": 1794979078105
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 14,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 68,
+     "length": 0,
+     "range": [
+      6,
+      7,
+      6,
+      7
+     ],
+     "text": "r",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "r",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 29,
+   "t": 1794979078106
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 30,
+   "t": 1794979078187
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 15,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 69,
+     "length": 0,
+     "range": [
+      6,
+      8,
+      6,
+      8
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 31,
+   "t": 1794979078188
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 32,
+   "t": 1794979078481
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 16,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 70,
+     "length": 0,
+     "range": [
+      6,
+      9,
+      6,
+      9
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 33,
+   "t": 1794979078483
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 34,
+   "t": 1794979078589
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 17,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 71,
+     "length": 0,
+     "range": [
+      6,
+      10,
+      6,
+      10
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 35,
+   "t": 1794979078591
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 36,
+   "t": 1794979078634
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 18,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 72,
+     "length": 0,
+     "range": [
+      6,
+      11,
+      6,
+      11
+     ],
+     "text": "i",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "i",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 37,
+   "t": 1794979078635
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 38,
+   "t": 1794979078808
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 19,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 73,
+     "length": 0,
+     "range": [
+      6,
+      12,
+      6,
+      12
+     ],
+     "text": "n",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "n",
+    "ageMs": 3,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 3
+   },
+   "seq": 39,
+   "t": 1794979078811
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 40,
+   "t": 1794979078888
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 20,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 74,
+     "length": 0,
+     "range": [
+      6,
+      13,
+      6,
+      13
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 41,
+   "t": 1794979078889
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 42,
+   "t": 1794979078918
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 21,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 75,
+     "length": 0,
+     "range": [
+      6,
+      14,
+      6,
+      14
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 43,
+   "t": 1794979078918
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 44,
+   "t": 1794979078960
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 22,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 76,
+     "length": 0,
+     "range": [
+      6,
+      15,
+      6,
+      15
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 45,
+   "t": 1794979078960
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 46,
+   "t": 1794979078996
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 23,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 77,
+     "length": 0,
+     "range": [
+      6,
+      16,
+      6,
+      16
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 47,
+   "t": 1794979078997
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 48,
+   "t": 1794979079047
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 24,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 78,
+     "length": 0,
+     "range": [
+      6,
+      17,
+      6,
+      17
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 49,
+   "t": 1794979079049
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 50,
+   "t": 1794979079097
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 25,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 79,
+     "length": 0,
+     "range": [
+      6,
+      18,
+      6,
+      18
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 51,
+   "t": 1794979079097
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 52,
+   "t": 1794979079143
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 26,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 80,
+     "length": 0,
+     "range": [
+      6,
+      19,
+      6,
+      19
+     ],
+     "text": "s",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "s",
+    "ageMs": 5,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 5
+   },
+   "seq": 53,
+   "t": 1794979079148
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 54,
+   "t": 1794979079212
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 27,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 81,
+     "length": 0,
+     "range": [
+      6,
+      20,
+      6,
+      20
+     ],
+     "text": ":",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ":",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 55,
+   "t": 1794979079213
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 56,
+   "t": 1794979079268
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 28,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 82,
+     "length": 0,
+     "range": [
+      6,
+      21,
+      6,
+      21
+     ],
+     "text": "\n        ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "beforeinput",
+    "detail": "insertParagraph",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "indent",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 57,
+   "t": 1794979079270
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 58,
+   "t": 1794979079298
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 29,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 91,
+     "length": 0,
+     "range": [
+      7,
+      9,
+      7,
+      9
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 59,
+   "t": 1794979079299
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 60,
+   "t": 1794979079333
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 30,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 92,
+     "length": 0,
+     "range": [
+      7,
+      10,
+      7,
+      10
+     ],
+     "text": "o",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "o",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 61,
+   "t": 1794979079333
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 62,
+   "t": 1794979079382
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 31,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 93,
+     "length": 0,
+     "range": [
+      7,
+      11,
+      7,
+      11
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 63,
+   "t": 1794979079382
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 64,
+   "t": 1794979079431
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 32,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 94,
+     "length": 0,
+     "range": [
+      7,
+      12,
+      7,
+      12
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 65,
+   "t": 1794979079431
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 66,
+   "t": 1794979079479
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 33,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 95,
+     "length": 0,
+     "range": [
+      7,
+      13,
+      7,
+      13
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 67,
+   "t": 1794979079480
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 68,
+   "t": 1794979079516
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 34,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 96,
+     "length": 0,
+     "range": [
+      7,
+      14,
+      7,
+      14
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 69,
+   "t": 1794979079517
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 70,
+   "t": 1794979079621
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 35,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 97,
+     "length": 0,
+     "range": [
+      7,
+      15,
+      7,
+      15
+     ],
+     "text": "+",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "+",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 71,
+   "t": 1794979079621
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 72,
+   "t": 1794979079829
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 36,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 98,
+     "length": 0,
+     "range": [
+      7,
+      16,
+      7,
+      16
+     ],
+     "text": "=",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "=",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 73,
+   "t": 1794979079831
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 74,
+   "t": 1794979080022
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 37,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 99,
+     "length": 0,
+     "range": [
+      7,
+      17,
+      7,
+      17
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 3,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 3
+   },
+   "seq": 75,
+   "t": 1794979080024
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 76,
+   "t": 1794979080157
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 38,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 100,
+     "length": 0,
+     "range": [
+      7,
+      18,
+      7,
+      18
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 77,
+   "t": 1794979080159
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 78,
+   "t": 1794979080216
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 39,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 101,
+     "length": 0,
+     "range": [
+      7,
+      19,
+      7,
+      19
+     ],
+     "text": "\n        ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "beforeinput",
+    "detail": "insertParagraph",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "indent",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 79,
+   "t": 1794979080218
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 80,
+   "t": 1794979080264
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 40,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 106,
+     "length": 4,
+     "range": [
+      8,
+      5,
+      8,
+      9
+     ],
+     "text": "",
+     "removed": "    "
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 8,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 6
+   },
+   "seq": 81,
+   "t": 1794979080271
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 82,
+   "t": 1794979080498
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 41,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 106,
+     "length": 0,
+     "range": [
+      8,
+      5,
+      8,
+      5
+     ],
+     "text": "r",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "r",
+    "ageMs": 3,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 3
+   },
+   "seq": 83,
+   "t": 1794979080502
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 84,
+   "t": 1794979080633
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 42,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 107,
+     "length": 0,
+     "range": [
+      8,
+      6,
+      8,
+      6
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 85,
+   "t": 1794979080634
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 86,
+   "t": 1794979080663
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 43,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 108,
+     "length": 0,
+     "range": [
+      8,
+      7,
+      8,
+      7
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 87,
+   "t": 1794979080664
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 88,
+   "t": 1794979080693
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 44,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 109,
+     "length": 0,
+     "range": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 89,
+   "t": 1794979080694
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 90,
+   "t": 1794979080737
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 45,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 110,
+     "length": 0,
+     "range": [
+      8,
+      9,
+      8,
+      9
+     ],
+     "text": "r",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "r",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 91,
+   "t": 1794979080738
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 92,
+   "t": 1794979080771
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 46,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 111,
+     "length": 0,
+     "range": [
+      8,
+      10,
+      8,
+      10
+     ],
+     "text": "n",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "n",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 93,
+   "t": 1794979080772
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 94,
+   "t": 1794979080813
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 47,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 112,
+     "length": 0,
+     "range": [
+      8,
+      11,
+      8,
+      11
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 95,
+   "t": 1794979080814
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 96,
+   "t": 1794979080852
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 48,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 113,
+     "length": 0,
+     "range": [
+      8,
+      12,
+      8,
+      12
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 97,
+   "t": 1794979080853
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 98,
+   "t": 1794979080896
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 49,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 114,
+     "length": 0,
+     "range": [
+      8,
+      13,
+      8,
+      13
+     ],
+     "text": "o",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "o",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 99,
+   "t": 1794979080897
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 100,
+   "t": 1794979080937
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 50,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 115,
+     "length": 0,
+     "range": [
+      8,
+      14,
+      8,
+      14
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 101,
+   "t": 1794979080938
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 102,
+   "t": 1794979080980
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 51,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 116,
+     "length": 0,
+     "range": [
+      8,
+      15,
+      8,
+      15
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 103,
+   "t": 1794979080981
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 104,
+   "t": 1794979081074
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 52,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 117,
+     "length": 0,
+     "range": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 105,
+   "t": 1794979081074
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 106,
+   "t": 1794979081107
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 53,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 118,
+     "length": 0,
+     "range": [
+      8,
+      17,
+      8,
+      17
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 107,
+   "t": 1794979081108
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 108,
+   "t": 1794979081144
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 54,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 119,
+     "length": 0,
+     "range": [
+      8,
+      18,
+      8,
+      18
+     ],
+     "text": "/",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "/",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 109,
+   "t": 1794979081145
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 110,
+   "t": 1794979081172
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 55,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 120,
+     "length": 0,
+     "range": [
+      8,
+      19,
+      8,
+      19
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 111,
+   "t": 1794979081173
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 112,
+   "t": 1794979081206
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 56,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 121,
+     "length": 0,
+     "range": [
+      8,
+      20,
+      8,
+      20
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 113,
+   "t": 1794979081207
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 114,
+   "t": 1794979081242
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 57,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 122,
+     "length": 0,
+     "range": [
+      8,
+      21,
+      8,
+      21
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 0,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 115,
+   "t": 1794979081243
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 116,
+   "t": 1794979081274
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 58,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 123,
+     "length": 0,
+     "range": [
+      8,
+      22,
+      8,
+      22
+     ],
+     "text": "n",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "n",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 117,
+   "t": 1794979081274
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 118,
+   "t": 1794979081307
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 59,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 124,
+     "length": 0,
+     "range": [
+      8,
+      23,
+      8,
+      23
+     ],
+     "text": "()",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "(",
+    "ageMs": 14,
+    "sameTask": true
+   },
+   "typed": "auto-close",
+   "command": {
+    "id": "type",
+    "ageMs": 14
+   },
+   "seq": 119,
+   "t": 1794979081320
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 120,
+   "t": 1794979081380
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 60,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 125,
+     "length": 0,
+     "range": [
+      8,
+      24,
+      8,
+      24
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 121,
+   "t": 1794979081381
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 122,
+   "t": 1794979081421
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 61,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 126,
+     "length": 0,
+     "range": [
+      8,
+      25,
+      8,
+      25
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 123,
+   "t": 1794979081421
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 124,
+   "t": 1794979081475
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 62,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 127,
+     "length": 0,
+     "range": [
+      8,
+      26,
+      8,
+      26
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 0,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 125,
+   "t": 1794979081475
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 126,
+   "t": 1794979081513
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 63,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 128,
+     "length": 0,
+     "range": [
+      8,
+      27,
+      8,
+      27
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 127,
+   "t": 1794979081514
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 128,
+   "t": 1794979081548
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 64,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 129,
+     "length": 0,
+     "range": [
+      8,
+      28,
+      8,
+      28
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 129,
+   "t": 1794979081549
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 130,
+   "t": 1794979081576
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 65,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 130,
+     "length": 0,
+     "range": [
+      8,
+      29,
+      8,
+      29
+     ],
+     "text": "s",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "s",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 131,
+   "t": 1794979081577
+  },
+  {
+   "type": "command",
+   "id": "hideSuggestWidget",
+   "seq": 132,
+   "t": 1794979081622
+  },
+  {
+   "type": "clipboard.copy",
+   "op": "copy",
+   "path": "main.py",
+   "text": "    print(average([1, 2, 3]))\n",
+   "copyId": "6186555f-ccc7-4bd6-9220-ef1628186992",
+   "trusted": true,
+   "ranges": [
+    {
+     "offset": 162,
+     "length": 29,
+     "wholeLine": true
+    }
+   ],
+   "versionId": 65,
+   "offset": 162,
+   "seq": 133,
+   "t": 1794979081698
+  },
+  {
+   "type": "clipboard.paste",
+   "path": "main.py",
+   "text": "    print(average([1, 2, 3]))\n",
+   "origin": "internal",
+   "copyId": "6186555f-ccc7-4bd6-9220-ef1628186992",
+   "mimeTypes": [
+    "text/plain",
+    "text/html",
+    "application/vnd.code.copymetadata",
+    "vscode-editor-data"
+   ],
+   "trusted": true,
+   "seq": 134,
+   "t": 1794979081815
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 66,
+   "reason": {
+    "source": "cursor",
+    "kind": "paste",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 192,
+     "length": 0,
+     "range": [
+      13,
+      1,
+      13,
+      1
+     ],
+     "text": "    print(average([1, 2, 3]))\n",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "paste",
+    "ageMs": 58,
+    "sameTask": false
+   },
+   "paste": {
+    "pasteSeq": 134,
+    "origin": "internal",
+    "trusted": true,
+    "copyId": "6186555f-ccc7-4bd6-9220-ef1628186992"
+   },
+   "seq": 135,
+   "t": 1794979081857
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 136,
+   "t": 1794979081947
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 67,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 220,
+     "length": 1,
+     "range": [
+      13,
+      29,
+      13,
+      30
+     ],
+     "text": "",
+     "removed": ")"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 137,
+   "t": 1794979081948
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 138,
+   "t": 1794979081957
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 68,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 219,
+     "length": 1,
+     "range": [
+      13,
+      28,
+      13,
+      29
+     ],
+     "text": "",
+     "removed": ")"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 139,
+   "t": 1794979081957
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 140,
+   "t": 1794979081967
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 69,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 218,
+     "length": 1,
+     "range": [
+      13,
+      27,
+      13,
+      28
+     ],
+     "text": "",
+     "removed": "]"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 0
+   },
+   "seq": 141,
+   "t": 1794979081968
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 142,
+   "t": 1794979081978
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 70,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 217,
+     "length": 1,
+     "range": [
+      13,
+      26,
+      13,
+      27
+     ],
+     "text": "",
+     "removed": "3"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 143,
+   "t": 1794979081978
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 144,
+   "t": 1794979081982
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 71,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 216,
+     "length": 1,
+     "range": [
+      13,
+      25,
+      13,
+      26
+     ],
+     "text": "",
+     "removed": " "
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 0
+   },
+   "seq": 145,
+   "t": 1794979081983
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 146,
+   "t": 1794979081997
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 72,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 215,
+     "length": 1,
+     "range": [
+      13,
+      24,
+      13,
+      25
+     ],
+     "text": "",
+     "removed": ","
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 147,
+   "t": 1794979081998
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 148,
+   "t": 1794979082001
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 73,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 214,
+     "length": 1,
+     "range": [
+      13,
+      23,
+      13,
+      24
+     ],
+     "text": "",
+     "removed": "2"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 0,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 0
+   },
+   "seq": 149,
+   "t": 1794979082001
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 150,
+   "t": 1794979082011
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 74,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 213,
+     "length": 1,
+     "range": [
+      13,
+      22,
+      13,
+      23
+     ],
+     "text": "",
+     "removed": " "
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 151,
+   "t": 1794979082011
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 152,
+   "t": 1794979082025
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 75,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 212,
+     "length": 1,
+     "range": [
+      13,
+      21,
+      13,
+      22
+     ],
+     "text": "",
+     "removed": ","
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 153,
+   "t": 1794979082026
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 154,
+   "t": 1794979082032
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 76,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 211,
+     "length": 1,
+     "range": [
+      13,
+      20,
+      13,
+      21
+     ],
+     "text": "",
+     "removed": "1"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 155,
+   "t": 1794979082032
+  },
+  {
+   "type": "command",
+   "id": "deleteLeft",
+   "seq": 156,
+   "t": 1794979082050
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 77,
+   "reason": {
+    "source": "cursor",
+    "kind": "executeCommands",
+    "detailedSource": "deleteLeft"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 210,
+     "length": 1,
+     "range": [
+      13,
+      19,
+      13,
+      20
+     ],
+     "text": "",
+     "removed": "["
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "Backspace",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "command": {
+    "id": "deleteLeft",
+    "ageMs": 1
+   },
+   "seq": 157,
+   "t": 1794979082050
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 158,
+   "t": 1794979082074
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 78,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 210,
+     "length": 0,
+     "range": [
+      13,
+      19,
+      13,
+      19
+     ],
+     "text": "[]",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "[",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "auto-close",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 159,
+   "t": 1794979082075
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 160,
+   "t": 1794979082115
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 79,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 211,
+     "length": 0,
+     "range": [
+      13,
+      20,
+      13,
+      20
+     ],
+     "text": "1",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "1",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 161,
+   "t": 1794979082116
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 162,
+   "t": 1794979082153
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 80,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 212,
+     "length": 0,
+     "range": [
+      13,
+      21,
+      13,
+      21
+     ],
+     "text": "0",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "0",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 163,
+   "t": 1794979082153
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 164,
+   "t": 1794979082190
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 81,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 213,
+     "length": 0,
+     "range": [
+      13,
+      22,
+      13,
+      22
+     ],
+     "text": ",",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ",",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 165,
+   "t": 1794979082190
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 166,
+   "t": 1794979082222
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 82,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 214,
+     "length": 0,
+     "range": [
+      13,
+      23,
+      13,
+      23
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 167,
+   "t": 1794979082223
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 168,
+   "t": 1794979082256
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 83,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 215,
+     "length": 0,
+     "range": [
+      13,
+      24,
+      13,
+      24
+     ],
+     "text": "2",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "2",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 169,
+   "t": 1794979082257
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 170,
+   "t": 1794979082283
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 84,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 216,
+     "length": 0,
+     "range": [
+      13,
+      25,
+      13,
+      25
+     ],
+     "text": "0",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "0",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 171,
+   "t": 1794979082285
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 172,
+   "t": 1794979082311
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 85,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 217,
+     "length": 1,
+     "range": [
+      13,
+      26,
+      13,
+      27
+     ],
+     "text": "]",
+     "removed": "]"
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "]",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 173,
+   "t": 1794979082312
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 174,
+   "t": 1794979082341
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 86,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 218,
+     "length": 0,
+     "range": [
+      13,
+      27,
+      13,
+      27
+     ],
+     "text": ")",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ")",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 175,
+   "t": 1794979082342
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 176,
+   "t": 1794979082369
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 87,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 219,
+     "length": 0,
+     "range": [
+      13,
+      28,
+      13,
+      28
+     ],
+     "text": ")",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ")",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 2
+   },
+   "seq": 177,
+   "t": 1794979082371
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 178,
+   "t": 1794979082462
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 88,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 220,
+     "length": 0,
+     "range": [
+      13,
+      29,
+      13,
+      29
+     ],
+     "text": "\n    ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "beforeinput",
+    "detail": "insertParagraph",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "indent",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 179,
+   "t": 1794979082464
+  },
+  {
+   "type": "clipboard.paste",
+   "path": "main.py",
+   "text": "    # found online",
+   "origin": "external",
+   "mimeTypes": [
+    "text/plain"
+   ],
+   "trusted": true,
+   "seq": 180,
+   "t": 1794979084417
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 89,
+   "reason": {
+    "source": "cursor",
+    "kind": "paste",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 225,
+     "length": 0,
+     "range": [
+      14,
+      5,
+      14,
+      5
+     ],
+     "text": "    # found online",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "paste",
+    "ageMs": 48,
+    "sameTask": false
+   },
+   "paste": {
+    "pasteSeq": 180,
+    "origin": "external",
+    "trusted": true
+   },
+   "seq": 181,
+   "t": 1794979084453
+  },
+  {
+   "type": "command",
+   "id": "undo",
+   "seq": 182,
+   "t": 1794979084546
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 90,
+   "reason": {
+    "source": "applyEdits"
+   },
+   "undoRedo": "undo",
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 225,
+     "length": 18,
+     "range": [
+      14,
+      5,
+      14,
+      23
+     ],
+     "text": "",
+     "removed": "    # found online"
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "z",
+    "ageMs": 14,
+    "sameTask": true
+   },
+   "command": {
+    "id": "undo",
+    "ageMs": 13
+   },
+   "seq": 183,
+   "t": 1794979084559
+  },
+  {
+   "type": "command",
+   "id": "redo",
+   "seq": 184,
+   "t": 1794979084575
+  },
+  {
+   "type": "edit",
+   "path": "main.py",
+   "versionId": 91,
+   "reason": {
+    "source": "applyEdits"
+   },
+   "undoRedo": "redo",
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 225,
+     "length": 0,
+     "range": [
+      14,
+      5,
+      14,
+      5
+     ],
+     "text": "    # found online",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "keydown",
+    "detail": "z",
+    "ageMs": 2,
+    "sameTask": true
+   },
+   "command": {
+    "id": "redo",
+    "ageMs": 2
+   },
+   "seq": 185,
+   "t": 1794979084577
+  },
+  {
+   "type": "command",
+   "id": "workbench.files.action.createFileFromExplorer",
+   "seq": 186,
+   "t": 1794979084756
+  },
+  {
+   "type": "command",
+   "id": "explorer.newFile",
+   "seq": 187,
+   "t": 1794979084757
+  },
+  {
+   "type": "fs.write",
+   "path": "stats.py",
+   "created": true,
+   "size": 0,
+   "text": "",
+   "seq": 188,
+   "t": 1794979084892
+  },
+  {
+   "type": "doc.open",
+   "path": "stats.py",
+   "text": "",
+   "eol": "\n",
+   "versionId": 1,
+   "seq": 189,
+   "t": 1794979084916
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 190,
+   "t": 1794979085093
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 2,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 0,
+     "length": 0,
+     "range": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "text": "d",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "d",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 191,
+   "t": 1794979085093
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 192,
+   "t": 1794979085127
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 3,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 1,
+     "length": 0,
+     "range": [
+      1,
+      2,
+      1,
+      2
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 193,
+   "t": 1794979085128
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 194,
+   "t": 1794979085178
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 4,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 2,
+     "length": 0,
+     "range": [
+      1,
+      3,
+      1,
+      3
+     ],
+     "text": "f",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "f",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 195,
+   "t": 1794979085178
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 196,
+   "t": 1794979085218
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 5,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 3,
+     "length": 0,
+     "range": [
+      1,
+      4,
+      1,
+      4
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 197,
+   "t": 1794979085218
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 198,
+   "t": 1794979085249
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 6,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 4,
+     "length": 0,
+     "range": [
+      1,
+      5,
+      1,
+      5
+     ],
+     "text": "s",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "s",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 199,
+   "t": 1794979085250
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 200,
+   "t": 1794979085278
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 7,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 5,
+     "length": 0,
+     "range": [
+      1,
+      6,
+      1,
+      6
+     ],
+     "text": "p",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "p",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 201,
+   "t": 1794979085278
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 202,
+   "t": 1794979085301
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 8,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 6,
+     "length": 0,
+     "range": [
+      1,
+      7,
+      1,
+      7
+     ],
+     "text": "r",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "r",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 203,
+   "t": 1794979085301
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 204,
+   "t": 1794979085326
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 9,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 7,
+     "length": 0,
+     "range": [
+      1,
+      8,
+      1,
+      8
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 205,
+   "t": 1794979085326
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 206,
+   "t": 1794979085351
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 10,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 8,
+     "length": 0,
+     "range": [
+      1,
+      9,
+      1,
+      9
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 207,
+   "t": 1794979085352
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 208,
+   "t": 1794979085381
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 11,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 9,
+     "length": 0,
+     "range": [
+      1,
+      10,
+      1,
+      10
+     ],
+     "text": "d",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "d",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 209,
+   "t": 1794979085381
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 210,
+   "t": 1794979085407
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 12,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 10,
+     "length": 0,
+     "range": [
+      1,
+      11,
+      1,
+      11
+     ],
+     "text": "()",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "(",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "auto-close",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 211,
+   "t": 1794979085407
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 212,
+   "t": 1794979085439
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 13,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 11,
+     "length": 0,
+     "range": [
+      1,
+      12,
+      1,
+      12
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 213,
+   "t": 1794979085439
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 214,
+   "t": 1794979085465
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 14,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 12,
+     "length": 0,
+     "range": [
+      1,
+      13,
+      1,
+      13
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 215,
+   "t": 1794979085465
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 216,
+   "t": 1794979085492
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 15,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 13,
+     "length": 0,
+     "range": [
+      1,
+      14,
+      1,
+      14
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 217,
+   "t": 1794979085493
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 218,
+   "t": 1794979085518
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 16,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 14,
+     "length": 0,
+     "range": [
+      1,
+      15,
+      1,
+      15
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 219,
+   "t": 1794979085518
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 220,
+   "t": 1794979085558
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 17,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 15,
+     "length": 0,
+     "range": [
+      1,
+      16,
+      1,
+      16
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 221,
+   "t": 1794979085559
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 222,
+   "t": 1794979085596
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 18,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 16,
+     "length": 0,
+     "range": [
+      1,
+      17,
+      1,
+      17
+     ],
+     "text": "s",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "s",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 223,
+   "t": 1794979085596
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 224,
+   "t": 1794979085627
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 19,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 17,
+     "length": 1,
+     "range": [
+      1,
+      18,
+      1,
+      19
+     ],
+     "text": ")",
+     "removed": ")"
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ")",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 225,
+   "t": 1794979085629
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 226,
+   "t": 1794979085656
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 20,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 18,
+     "length": 0,
+     "range": [
+      1,
+      19,
+      1,
+      19
+     ],
+     "text": ":",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ":",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 227,
+   "t": 1794979085657
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 228,
+   "t": 1794979085689
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 21,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 19,
+     "length": 0,
+     "range": [
+      1,
+      20,
+      1,
+      20
+     ],
+     "text": "\n    ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "beforeinput",
+    "detail": "insertParagraph",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "indent",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 229,
+   "t": 1794979085690
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 230,
+   "t": 1794979085694
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 22,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 24,
+     "length": 0,
+     "range": [
+      2,
+      5,
+      2,
+      5
+     ],
+     "text": "r",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "r",
+    "ageMs": 0,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 231,
+   "t": 1794979085694
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 232,
+   "t": 1794979085723
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 23,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 25,
+     "length": 0,
+     "range": [
+      2,
+      6,
+      2,
+      6
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 233,
+   "t": 1794979085724
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 234,
+   "t": 1794979085750
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 24,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 26,
+     "length": 0,
+     "range": [
+      2,
+      7,
+      2,
+      7
+     ],
+     "text": "t",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "t",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 235,
+   "t": 1794979085750
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 236,
+   "t": 1794979085775
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 25,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 27,
+     "length": 0,
+     "range": [
+      2,
+      8,
+      2,
+      8
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 237,
+   "t": 1794979085776
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 238,
+   "t": 1794979085802
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 26,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 28,
+     "length": 0,
+     "range": [
+      2,
+      9,
+      2,
+      9
+     ],
+     "text": "r",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "r",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 239,
+   "t": 1794979085802
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 240,
+   "t": 1794979085833
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 27,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 29,
+     "length": 0,
+     "range": [
+      2,
+      10,
+      2,
+      10
+     ],
+     "text": "n",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "n",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 241,
+   "t": 1794979085833
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 242,
+   "t": 1794979085859
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 28,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 30,
+     "length": 0,
+     "range": [
+      2,
+      11,
+      2,
+      11
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 243,
+   "t": 1794979085860
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 244,
+   "t": 1794979085899
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 29,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 31,
+     "length": 0,
+     "range": [
+      2,
+      12,
+      2,
+      12
+     ],
+     "text": "m",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "m",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 245,
+   "t": 1794979085900
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 246,
+   "t": 1794979085948
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 30,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 32,
+     "length": 0,
+     "range": [
+      2,
+      13,
+      2,
+      13
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 247,
+   "t": 1794979085949
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 248,
+   "t": 1794979085986
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 31,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 33,
+     "length": 0,
+     "range": [
+      2,
+      14,
+      2,
+      14
+     ],
+     "text": "x",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "x",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 249,
+   "t": 1794979085987
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 250,
+   "t": 1794979086026
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 32,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 34,
+     "length": 0,
+     "range": [
+      2,
+      15,
+      2,
+      15
+     ],
+     "text": "()",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "(",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "auto-close",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 251,
+   "t": 1794979086027
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 252,
+   "t": 1794979086054
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 33,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 35,
+     "length": 0,
+     "range": [
+      2,
+      16,
+      2,
+      16
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 253,
+   "t": 1794979086054
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 254,
+   "t": 1794979086083
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 34,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 36,
+     "length": 0,
+     "range": [
+      2,
+      17,
+      2,
+      17
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 255,
+   "t": 1794979086084
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 256,
+   "t": 1794979086124
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 35,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 37,
+     "length": 0,
+     "range": [
+      2,
+      18,
+      2,
+      18
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 257,
+   "t": 1794979086125
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 258,
+   "t": 1794979086170
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 36,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 38,
+     "length": 0,
+     "range": [
+      2,
+      19,
+      2,
+      19
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 259,
+   "t": 1794979086171
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 260,
+   "t": 1794979086223
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 37,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 39,
+     "length": 0,
+     "range": [
+      2,
+      20,
+      2,
+      20
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 261,
+   "t": 1794979086223
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 262,
+   "t": 1794979086254
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 38,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 40,
+     "length": 0,
+     "range": [
+      2,
+      21,
+      2,
+      21
+     ],
+     "text": "s",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "s",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 263,
+   "t": 1794979086255
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 264,
+   "t": 1794979086292
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 39,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 41,
+     "length": 1,
+     "range": [
+      2,
+      22,
+      2,
+      23
+     ],
+     "text": ")",
+     "removed": ")"
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ")",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 265,
+   "t": 1794979086293
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 266,
+   "t": 1794979086324
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 40,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 42,
+     "length": 0,
+     "range": [
+      2,
+      23,
+      2,
+      23
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 267,
+   "t": 1794979086325
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 268,
+   "t": 1794979086354
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 41,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 43,
+     "length": 0,
+     "range": [
+      2,
+      24,
+      2,
+      24
+     ],
+     "text": "-",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "-",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 269,
+   "t": 1794979086355
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 270,
+   "t": 1794979086380
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 42,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 44,
+     "length": 0,
+     "range": [
+      2,
+      25,
+      2,
+      25
+     ],
+     "text": " ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": " ",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 271,
+   "t": 1794979086381
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 272,
+   "t": 1794979086422
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 43,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 45,
+     "length": 0,
+     "range": [
+      2,
+      26,
+      2,
+      26
+     ],
+     "text": "m",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "m",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 273,
+   "t": 1794979086422
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 274,
+   "t": 1794979086454
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 44,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 46,
+     "length": 0,
+     "range": [
+      2,
+      27,
+      2,
+      27
+     ],
+     "text": "i",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "i",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 275,
+   "t": 1794979086454
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 276,
+   "t": 1794979086485
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 45,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 47,
+     "length": 0,
+     "range": [
+      2,
+      28,
+      2,
+      28
+     ],
+     "text": "n",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "n",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 277,
+   "t": 1794979086485
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 278,
+   "t": 1794979086510
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 46,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 48,
+     "length": 0,
+     "range": [
+      2,
+      29,
+      2,
+      29
+     ],
+     "text": "()",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "(",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "auto-close",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 279,
+   "t": 1794979086511
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 280,
+   "t": 1794979086538
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 47,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 49,
+     "length": 0,
+     "range": [
+      2,
+      30,
+      2,
+      30
+     ],
+     "text": "v",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "v",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 281,
+   "t": 1794979086539
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 282,
+   "t": 1794979086576
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 48,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 50,
+     "length": 0,
+     "range": [
+      2,
+      31,
+      2,
+      31
+     ],
+     "text": "a",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "a",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 283,
+   "t": 1794979086577
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 284,
+   "t": 1794979086604
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 49,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 51,
+     "length": 0,
+     "range": [
+      2,
+      32,
+      2,
+      32
+     ],
+     "text": "l",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "l",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 285,
+   "t": 1794979086605
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 286,
+   "t": 1794979086630
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 50,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 52,
+     "length": 0,
+     "range": [
+      2,
+      33,
+      2,
+      33
+     ],
+     "text": "u",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "u",
+    "ageMs": 0,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 287,
+   "t": 1794979086630
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 288,
+   "t": 1794979086657
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 51,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 53,
+     "length": 0,
+     "range": [
+      2,
+      34,
+      2,
+      34
+     ],
+     "text": "e",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "e",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 0
+   },
+   "seq": 289,
+   "t": 1794979086657
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 290,
+   "t": 1794979086690
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 52,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 54,
+     "length": 0,
+     "range": [
+      2,
+      35,
+      2,
+      35
+     ],
+     "text": "s",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": "s",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 291,
+   "t": 1794979086691
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 292,
+   "t": 1794979086723
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 53,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 55,
+     "length": 1,
+     "range": [
+      2,
+      36,
+      2,
+      37
+     ],
+     "text": ")",
+     "removed": ")"
+    }
+   ],
+   "input": {
+    "type": "textupdate",
+    "data": ")",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "exact",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 293,
+   "t": 1794979086723
+  },
+  {
+   "type": "command",
+   "id": "type",
+   "seq": 294,
+   "t": 1794979086765
+  },
+  {
+   "type": "edit",
+   "path": "stats.py",
+   "versionId": 54,
+   "reason": {
+    "source": "cursor",
+    "kind": "type",
+    "detailedSource": "keyboard"
+   },
+   "isFlush": false,
+   "isEolChange": false,
+   "eol": "\n",
+   "changes": [
+    {
+     "offset": 56,
+     "length": 0,
+     "range": [
+      2,
+      37,
+      2,
+      37
+     ],
+     "text": "\n    ",
+     "removed": ""
+    }
+   ],
+   "input": {
+    "type": "beforeinput",
+    "detail": "insertParagraph",
+    "ageMs": 1,
+    "sameTask": true
+   },
+   "typed": "indent",
+   "command": {
+    "id": "type",
+    "ageMs": 1
+   },
+   "seq": 295,
+   "t": 1794979086766
+  },
+  {
+   "type": "command",
+   "id": "renameFile",
+   "seq": 296,
+   "t": 1794979088444
+  },
+  {
+   "type": "fs.rename",
+   "from": "stats.py",
+   "to": "spread.py",
+   "isDirectory": false,
+   "movedFiles": [
+    [
+     "stats.py",
+     "spread.py"
+    ]
+   ],
+   "seq": 297,
+   "t": 1794979088526
+  },
+  {
+   "type": "doc.open",
+   "path": "spread.py",
+   "text": "def spread(values):\n    return max(values) - min(values)\n    ",
+   "eol": "\n",
+   "versionId": 1,
+   "seq": 298,
+   "t": 1794979088553
+  },
+  {
+   "type": "command",
+   "id": "drafttrace.run",
+   "seq": 299,
+   "t": 1794979088714
+  },
+  {
+   "type": "config.change",
+   "keys": [
+    "terminal.integrated.suggest.providers"
+   ],
+   "values": {
+    "terminal.integrated.suggest.providers": {
+     "lsp": false
+    }
+   },
+   "seq": 300,
+   "t": 1794979088773
+  },
+  {
+   "type": "command",
+   "id": "workbench.action.files.saveAll",
+   "seq": 301,
+   "t": 1794979089407
+  },
+  {
+   "type": "command",
+   "id": "saveAll",
+   "seq": 302,
+   "t": 1794979089408
+  },
+  {
+   "type": "fs.write",
+   "path": "spread.py",
+   "created": false,
+   "size": 61,
+   "text": "def spread(values):\n    return max(values) - min(values)\n    ",
+   "seq": 303,
+   "t": 1794979089414
+  },
+  {
+   "type": "fs.write",
+   "path": "main.py",
+   "created": false,
+   "size": 244,
+   "text": "# Assignment 1: averages\n\n\ndef average(values):\n    total = 0\n    for v in values:\n        total += v\n    return total / len(values)\n\n\nif __name__ == \"__main__\":\n    print(average([1, 2, 3]))\n    print(average([10, 20]))\n        # found online\n",
+   "seq": 304,
+   "t": 1794979089415
+  }
+ ],
+ "files": {
+  "main.py": "# Assignment 1: averages\n\n\ndef average(values):\n    total = 0\n    for v in values:\n        total += v\n    return total / len(values)\n\n\nif __name__ == \"__main__\":\n    print(average([1, 2, 3]))\n    print(average([10, 20]))\n        # found online\n",
+  "README.txt": "Write average(values) so that it returns the mean of a list of numbers.\n",
+  "spread.py": "def spread(values):\n    return max(values) - min(values)\n    "
+ }
+}

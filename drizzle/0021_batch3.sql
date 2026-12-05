@@ -1,0 +1,1 @@
+ALTER TABLE "chat_messages" ADD COLUMN "ai_model" text;

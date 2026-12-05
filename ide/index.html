@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>DraftTrace Code</title>
+    <link rel="icon" href="data:," />
+    <style>
+      /* The screen shown instead of the workspace when this browser cannot record correctly (see the script below). */
+      .dt-gate { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; overflow: auto;
+        background: #f8fafc; color: #0f172a; font: 400 15px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .dt-gate-card { max-width: 34rem; background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px 28px; }
+      .dt-gate h1 { font-size: 19px; line-height: 1.3; margin: 0 0 12px; }
+      .dt-gate p { margin: 0 0 10px; }
+      .dt-gate .dt-gate-link { word-break: break-all; font-size: 13px; color: #334155; background: #f1f5f9; padding: 6px 8px; border-radius: 6px; }
+      .dt-gate .dt-gate-detail { font-size: 12px; color: #64748b; margin-top: 14px; }
+      .dt-gate .dt-gate-button { display: inline-block; margin-top: 6px; padding: 8px 14px; border: 0; border-radius: 6px; background: #1d4ed8; color: #fff; text-decoration: none; font: inherit; font-weight: 600; cursor: pointer; }
+      .dt-gate .dt-gate-button:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+      .dt-gate .dt-gate-secondary { background: transparent; color: inherit; border: 1px solid #cbd5e1; }
+      @media (prefers-color-scheme: dark) {
+        .dt-gate { background: #0f172a; color: #e2e8f0; }
+        .dt-gate-card { background: #1e293b; border-color: #334155; }
+        .dt-gate .dt-gate-link { background: #0f172a; color: #cbd5e1; }
+        .dt-gate .dt-gate-detail { color: #94a3b8; }
+      }
+    </style>
+    <script>
+      // Runs before the workspace (old syntax on purpose, so it runs in any browser). The workspace
+      // records how every piece of text arrived; a browser without what that needs would let the
+      // student work while the record came out wrong. Such a browser gets a plain message instead,
+      // and the workspace does not start (entry.ts checks window.drafttraceUnsupported).
+      (function () {
+        var missing = [];
+        function need(ok, what) { try { if (!ok()) missing.push(what); } catch (e) { missing.push(what); } }
+        need(function () { return 'noModule' in document.createElement('script'); }, 'module scripts');
+        need(function () { return typeof Intl === 'object' && typeof Intl.Segmenter === 'function'; }, 'Intl.Segmenter');
+        // How a typed character is told apart from one that arrived some other way.
+        need(function () { return typeof window.EditContext === 'function' || 'onbeforeinput' in document.documentElement; }, 'beforeinput events');
+        // How two tabs of the same attempt keep out of each other's way.
+        need(function () { return !!navigator.locks || typeof BroadcastChannel === 'function'; }, 'Web Locks or BroadcastChannel');
+        // Syntax the workspace's code uses (a browser without it cannot even load it).
+        // (A page policy that forbids new Function says nothing about the browser: that counts as a pass.)
+        need(function () {
+          try { new Function('class A { static { this.x = 1 } }; return [1].at(-1) ?? 0'); } catch (e) { if (!(e instanceof SyntaxError)) return true; throw e; }
+          return new RegExp('(?<=a)b').test('ab');
+        }, 'current JavaScript');
+
+        function show(title, paragraphs, detail, button) {
+          var render = function () {
+            var gate = document.createElement('div');
+            gate.className = 'dt-gate';
+            var card = document.createElement('div');
+            card.className = 'dt-gate-card';
+            card.setAttribute('role', 'alert');
+            var h = document.createElement('h1');
+            h.textContent = title;
+            card.appendChild(h);
+            for (var i = 0; i < paragraphs.length; i++) {
+              var p = document.createElement('p');
+              p.textContent = paragraphs[i];
+              card.appendChild(p);
+            }
+            var link = document.createElement('p');
+            link.className = 'dt-gate-link';
+            link.textContent = location.href;
+            card.appendChild(link);
+            if (button) {
+              var a = document.createElement('a');
+              a.className = 'dt-gate-button';
+              a.href = location.href;
+              a.target = '_blank';
+              a.rel = 'noopener';
+              a.textContent = button;
+              card.appendChild(a);
+            }
+            if (detail) {
+              var d = document.createElement('p');
+              d.className = 'dt-gate-detail';
+              d.textContent = detail;
+              card.appendChild(d);
+            }
+            gate.appendChild(card);
+            var old = document.querySelector('.dt-gate');
+            if (old) old.parentNode.removeChild(old);
+            document.body.appendChild(gate);
+            var wb = document.getElementById('workbench');
+            if (wb) wb.setAttribute('inert', '');
+          };
+          if (document.body) render(); else document.addEventListener('DOMContentLoaded', render);
+        }
+        window.drafttraceShowGate = show;
+
+        var browsers = 'Open the same link in an up-to-date Chrome, Microsoft Edge or Firefox. On a Chromebook, use Chrome.';
+        if (missing.length) {
+          window.drafttraceUnsupported = missing.join(', ');
+          show('This browser can’t be used for this assignment',
+            ['The workspace keeps a record of how your code is written, and this browser can’t keep that record correctly. Nothing has been recorded or changed.', browsers],
+            'Missing: ' + missing.join(', ') + '. ' + navigator.userAgent);
+          return;
+        }
+        // A browser that passes the checks above but still cannot parse the workspace's code: the
+        // entry script never runs. Only until it does (entry.ts sets drafttraceEntered); after that
+        // entry.ts reports its own failures, and a session already running is never covered.
+        window.addEventListener('error', function (e) {
+          if (window.drafttraceEntered || window.drafttraceUnsupported) return;
+          var message = String((e && e.message) || '');
+          if (!/SyntaxError/.test(message) || !e.filename || e.filename.indexOf(location.origin + '/') !== 0) return;
+          window.drafttraceUnsupported = message;
+          show('This browser can’t be used for this assignment',
+            ['This browser could not load the workspace. Nothing has been recorded or changed.', browsers],
+            message + '. ' + navigator.userAgent);
+        }, true);
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- The host page's top bar (assignment, Run, Submit, save status) goes above #workbench. -->
+    <div id="workbench"><div class="ide-loading" role="status"><span>Opening your files…</span></div></div>
+    <script type="module" src="./src/entry.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+# Build outputs and installs never enter the context: every stage installs and
+# builds its own, for Linux. The `**/` forms matter — a bare `node_modules`
+# only matches at the context root, and a host `ide/node_modules` (macOS
+# native binaries) copied over the container's own install breaks the build.
+**/node_modules
+**/dist
+**/dist-test
+dist-server
+runner/.cache
+runner/test/.build
+ide/test/output
+.git
+.env
+.env.*
+**/*.log
+**/.DS_Store
+**/__pycache__
+.prov-test
+.ob-test
+.lti-test
+.tmp
+.vite
+.claude
+.codex
+# Not needed to build or run the app — keeps the build context small and the
+# image free of research material.
+docs
+benchmark
+test
+scripts/stress
+scripts/sim
+scripts/research
+scripts/audit
+*.md
+!README.md

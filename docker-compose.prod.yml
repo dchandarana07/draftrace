@@ -1,0 +1,56 @@
+# Self-contained prod-like stack (app + Postgres) for staging / a single box.
+# For real production, use a MANAGED Postgres instead: drop the `db` service and
+# point DATABASE_URL at the managed instance. Keep this separate from the dev
+# database container the README starts on :5433 (`drafttrace-dev-db`).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: asuwriter
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: asuwriter
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U asuwriter']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgres://asuwriter:${POSTGRES_PASSWORD}@db:5432/asuwriter
+      COOKIE_SECRET: ${COOKIE_SECRET:?set COOKIE_SECRET}
+      LTI_CONSUMER_KEY: ${LTI_CONSUMER_KEY:-}
+      LTI_SHARED_SECRET: ${LTI_SHARED_SECRET:-}
+      LTI_LAUNCH_URL: ${LTI_LAUNCH_URL:-}
+      LTI_APP_BASE: ${LTI_APP_BASE:-}
+      # Empty means the default for each of these (see .env.example).
+      LTI_FRAME_ANCESTORS: ${LTI_FRAME_ANCESTORS:-}
+      MEMBERSHIP_TTL_DAYS: ${MEMBERSHIP_TTL_DAYS:-}
+      CANVAS_BASE_URL: ${CANVAS_BASE_URL:-}
+      CANVAS_API_TOKEN: ${CANVAS_API_TOKEN:-}
+      CANVAS_COURSE_ID: ${CANVAS_COURSE_ID:-}
+      # '1' lets instructors delete coding attempts; empty keeps them (the default).
+      CODE_DELETION_ENABLED: ${CODE_DELETION_ENABLED:-}
+      # Sign-in. NODE_ENV is production in the image, so there is no dev sign-in,
+      # and the demo is off below. Without ADMIN_LOGIN_TOKEN (24+ characters; it
+      # enables the instructor form at /api/auth/admin-login) or a complete LTI
+      # 1.1 setup above, nobody can sign in to this stack. See DEPLOY.md.
+      ADMIN_LOGIN_TOKEN: ${ADMIN_LOGIN_TOKEN:-}
+      # A school's own install: no public demo (guest accounts at /). See DEPLOY.md.
+      DEMO_ENABLED: '0'
+      PORT: 8080
+    # The server trusts one proxy hop for client addresses (`trust proxy` 1).
+    # Publishing the port directly, as here, is for a private staging box: on a
+    # public address put one reverse proxy (TLS) in front and do not expose 8080,
+    # or per-address rate limits can be evaded with a forged X-Forwarded-For.
+    ports:
+      - '8080:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
